@@ -15,3 +15,9 @@ npm run dev
 # Build for production in the dist/ directory
 npm run build
 ```
+
+## Development log
+
+### 2026-05-19
+- Rework the error message so the error survives the round trip instead of being flattened.
+- Extract the lint rule so the message is written once and read by everyone.
