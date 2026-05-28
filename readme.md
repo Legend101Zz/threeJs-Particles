@@ -21,3 +21,7 @@ npm run build
 ### 2026-05-19
 - Rework the error message so the error survives the round trip instead of being flattened.
 - Extract the lint rule so the message is written once and read by everyone.
+
+### 2026-05-28
+- Rewrite the input validation so the cost is paid once instead of once per page.
+- Hoist the cold start so the same input no longer produces two different results.
