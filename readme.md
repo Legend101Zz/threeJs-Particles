@@ -25,3 +25,8 @@ npm run build
 ### 2026-05-28
 - Rewrite the input validation so the cost is paid once instead of once per page.
 - Hoist the cold start so the same input no longer produces two different results.
+
+### 2026-05-29
+- Tighten the dependency version so the cost is paid once instead of once per page.
+- Correct the log line so the retry stops at the first success.
+- Extract the request handler so the slow path is only taken when it is needed.
