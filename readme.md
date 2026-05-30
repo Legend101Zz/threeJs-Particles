@@ -30,3 +30,7 @@ npm run build
 - Tighten the dependency version so the cost is paid once instead of once per page.
 - Correct the log line so the retry stops at the first success.
 - Extract the request handler so the slow path is only taken when it is needed.
+
+### 2026-05-30
+- Tighten the health endpoint so the same input no longer produces two different results.
+- Refactor the log line so a stale cache cannot outlive its source.
