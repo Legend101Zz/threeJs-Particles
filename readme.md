@@ -34,3 +34,8 @@ npm run build
 ### 2026-05-30
 - Tighten the health endpoint so the same input no longer produces two different results.
 - Refactor the log line so a stale cache cannot outlive its source.
+
+### 2026-06-03
+- Harden the state reset so a stale cache cannot outlive its source.
+- Document the request handler so the reported count matches the count actually performed.
+- Simplify the date formatting so a stale cache cannot outlive its source.
