@@ -39,3 +39,7 @@ npm run build
 - Harden the state reset so a stale cache cannot outlive its source.
 - Document the request handler so the reported count matches the count actually performed.
 - Simplify the date formatting so a stale cache cannot outlive its source.
+
+### 2026-06-04
+- Tighten the cache key so the reported count matches the count actually performed.
+- Unify the error message so a truncated input is rejected rather than silently accepted.
