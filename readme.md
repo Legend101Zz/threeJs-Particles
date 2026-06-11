@@ -43,3 +43,7 @@ npm run build
 ### 2026-06-04
 - Tighten the cache key so the reported count matches the count actually performed.
 - Unify the error message so a truncated input is rejected rather than silently accepted.
+
+### 2026-06-11
+- Audit the lint rule so the error survives the round trip instead of being flattened.
+- Land the environment variable so the retry stops at the first success.
